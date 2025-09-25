@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    int intNumber = 7;
+    cout << "The value of Integer is " << intNumber << ". The size of Integer is " << sizeof(intNumber) << endl;
+
+    float floatNumber = 3.14;
+    cout << "The value of Float is " << floatNumber << ". The size of Float is " <<sizeof(floatNumber) << endl;
+
+    double doubleNumber = 45.123;
+    cout << "The value of doubleNumber is " << doubleNumber << ". The size of doubleNumber is " <<sizeof(doubleNumber) << endl;
+
+
+    bool boolean = true;
+    cout << "The value of boolean is " << boolean << ". The size of boolean is " << sizeof(boolean) << endl;
+
+
+    char character= 'A';
+    cout << "The value of boolean is" << character << ". The size of character is " << sizeof(boolean) << endl;
+
+    return 0;
+
+}
